@@ -16,6 +16,7 @@ original lab content and the completed tasks, already executed so all outputs ar
 | [09](Lab09_NER) | Named Entity Recognition | NER on user input, adding missed entities + counts + visualization, training a custom NER model |
 | [10](Lab10_Machine_Translation) | Machine translation (Keras LSTM) | Layer questions, English → French encoder–decoder LSTM (Embedding → LSTM → RepeatVector → LSTM → softmax) trained on 20k short sentence pairs from the Kaggle dataset |
 | [11](Lab11_Attention_RNN) | Attention with RNN | Attention weights for 3 questions, attention comparison for two similar questions |
+| [13](Lab13_Information_Retrieval) | Information retrieval for RAG | TF-IDF + cosine-similarity search, top-k retrieval, query/k exercises, sparse vs dense retrieval, adding a document and rebuilding the index (Part 1 & Part 2 notebooks) |
 
 ## Running the notebooks
 
